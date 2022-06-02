@@ -1,7 +1,7 @@
 > ## Author Notes
 > - This is specific to the Zenoss RM event API and a separate doc will be created for the Zenoss Cloud events API once it's available to me. 
 > - To customize for your environment replace `[URL]` with your Zenoss URL i.e. `https://zenny.zenoss.io`
-> - Raw markdown version available at: 
+> - [Raw markdown version](https://github.com/dan-smalley/ZenossGuides/blob/main/Zenoss%20Event%20API%20Guide.md)
 
 # Table of Contents
 - [Intro](https://github.com/dan-smalley/ZenossGuides/wiki/Zenoss-Event-API-Guide#intro)
